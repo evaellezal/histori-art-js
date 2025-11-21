@@ -1,0 +1,406 @@
+:root {
+    /*variables pour code sombre, appris sur MDN*/
+    --bg-color: #060404;
+    --text-color: #c9a959;
+    --bg-section-dark: #060404;
+    --bg-section-light: white;
+    --bg-banner: black;
+    --bg-main-dark: rgb(48, 47, 47);
+}
+
+[data-theme="light"] {
+    /*variables pour code clair*/
+    --bg-color: white;
+    --text-color: #b9923b;
+    --bg-section-dark: #e9e9e9;
+    --bg-section-light: white;
+    --bg-banner: #e9e9e9;
+    --bg-main-dark: #e4e4e4;
+}
+
+.body {
+    background: var(--bg-color); /*couelur de fond*/
+    color: var(--text-color);/*couleur du texte*/
+    transition: 0.3s ease;/*animation smoth du changement de theme*/
+}
+
+* {
+    box-sizing: border-box;/*pour avoir border et padding (espace cotenu et element)*/
+    margin: 0;/*initialise a 0*/
+    padding: 0;/*same*/
+}
+
+p, h1, h2, h3, h4, a, .entree, .textfooter, .guide {
+    color: var(--text-color);/*couleur du texte*/
+}
+
+p {
+    font-family: 'Dancing Script', sans-serif;/*police d'ecriture*/
+    font-size: 20px;
+    text-align: center;
+}
+
+h1 {
+    font-family:'Dancing Script',sans-serif;/*police d'ecriture*/
+    font-size: 72px;
+    text-align:center;
+    font-weight:bold;/*rend le texte gras*/
+}
+
+h2 {
+    font-family:'Dancing Script',sans-serif;/*police d'ecriture*/
+    font-size: 36px;
+    text-align: center;
+}
+
+h3 {
+    font-family:'Dancing Script',sans-serif;/*police d'ecriture*/
+    font-size: 40px;
+    text-align: center;
+}
+
+h4 {
+    font-family:'Dancing Script',sans-serif;/*police d'ecriture*/
+    font-size: 50px;
+    text-align:center;
+}
+
+.banner {
+    background: var(--bg-banner);/*couelur de fond*/
+    height: 270px;
+}
+
+main {
+    background: var(--bg-main-dark);/*couleur de fond*/
+}
+
+.guide {
+    display:flex;
+    justify-content: space-around;
+    align-items:stretch;
+}
+
+.bandeau1 {
+    background: var(--bg-section-light);/*couleur de fond*/
+    display:flex;
+    justify-content: space-between;
+    height:800px;
+    width: 100%;
+}
+
+img {
+    width: 100%;
+    object-fit: cover;
+    text-align: center;
+}
+
+.image11, .image21, .image31 {
+    width:30%;
+}
+
+.image11 { height: 200px; margin: 25px 50px; }
+.image21 { height: 100px; margin: 70px 50px; }
+.image31 { height: 100px; margin: 55px 50px; }
+
+.bandeau2 {
+    background: var(--bg-section-dark);/*couleur de fond*/
+    display: flex;
+    height:600px;
+    width: 100%;
+}
+
+.image12 {
+    width:20%;
+    height: 100px;
+    margin: 40px 20px 20px;
+}
+
+.texte12 {
+    width:65%;
+    height: 100px;
+    margin: 70px 20px 20px;
+}
+
+.intermédiaire {
+    background: var(--bg-section-light);/*couleur de fond*/
+    height:100px;
+}
+
+.bandeau3 {
+    background: var(--bg-section-light);/*couleur de fond*/
+    display: flex;
+    justify-content: space-between;
+    height:700px;
+    width: 100%;
+}
+
+footer {
+    background: var(--bg-banner);/*couleur de fond*/
+    justify-content: center;
+    height:50px;
+}
+
+.image13, .image23, .image33, .image43 {
+    width: 30%;
+    margin: 30px 20px 20px;
+}
+
+.lien {
+    background: var(--bg-section-light);/*couleur de fond*/
+    font-size: 40px;
+    height:100px;
+    display:flex;
+    align-items:center;
+    justify-content: center;
+}
+
+a {
+    font-size: 40px;
+    font-family:'Dancing Script',sans-serif;
+    text-decoration: none;
+}
+
+.footer {
+    display:flex;
+    align-items:center;
+    justify-content: flex-start;
+    width:100%;
+    background: var(--bg-banner);
+    height: 10px
+}
+
+.imagefooter {
+    width:5%;
+    display:flex;
+    align-items: flex-start;
+}
+
+.textfooter {
+    width: 100%;
+    display:flex;
+    align-items:center;
+    justify-content: center;
+}
+
+.communes {
+    background: var(--bg-section-dark);/*couleur de fond*/
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    width:100%;
+}
+
+.rare {
+    background: var(--bg-section-dark);/*couleur de fond*/
+    display:flex;
+    align-items:center;
+    justify-content: center;
+}
+
+.maitre {
+    background: var(--bg-section-dark);/*couleur de fond*/
+    display:flex;
+    align-items:center;
+    justify-content: center;
+}
+
+.legendaire {
+    background: var(--bg-section-dark);/*couleur de fond*/
+    display:flex;
+    align-items:center;
+    justify-content: center;
+}
+
+.c1, .c2, .c3, .c4,
+.r1, .r2, .r3, .r4,
+.m1, .m2, .m3, .m4,
+.l1, .l2, .l3, .l4 {
+    width: 20%; /*largeur des cartes*/
+    margin: 30px 20px 20px;
+}
+
+.entree {
+    font-family:'Dancing Script',sans-serif;
+    font-size: 60px;
+    display:flex;
+    align-items:center;
+    justify-content: flex-start;
+}
+
+.tabs {
+    display:flex;
+    justify-content:center;
+    background: var(--bg-section-light);/*couleur de fond*/
+    padding:20px;
+}
+
+.tab {
+    font-family:'Dancing Script',sans-serif;
+    font-size:30px;
+    padding:10px 20px;
+    margin:0 10px;
+    cursor:pointer;
+    border:none;
+    background:rgb(194, 175, 129);/*couleur des fenetres*/
+    color:black;
+    border-radius:8px;
+}
+
+.tab.active {
+    background:black;
+    color:white;
+}
+
+.tab-content {
+    display:none;
+}
+
+.tab-content.visible {
+    display:block;
+}
+
+#themeToggle { /* # c'est parce que c'est un ID, . c'est pour une class */
+    font-family: 'Dancing Script', sans-serif; /* Police google font*/
+    font-size: 28px; 
+    padding: 10px 25px; /* L'espace entre texte et bords du bouton */
+    border: 2px solid var(--text-color); /* Bordure de 2px et couleur*/
+    background: transparent;
+    color: var(--text-color); 
+    border-radius: 12px; /* Arrondit les coins du bouton*/
+    cursor: pointer; /* Change le curseur en main quand on survole le bouton, recommendé sur les forums */
+    transition: 0.3s ease, color 0.3s ease, background 0.3s ease, border 0.3s ease; 
+        /*ease c'est une acceleration croissante*/
+        /* Animation douce de 0.3s pour couleur,fond,bordure et transition*/
+    box-shadow: 0 0 8px rgba(201, 169, 89, 0.4); 
+        /*halo autour du bouton*/
+}
+
+
+#themeToggle:hover {/*etat de la souris*/
+    background: var(--text-color);
+    color: #1111;
+    box-shadow: 0 0 15px rgba(201, 169, 89, 0.8), 0 0 25px rgba(201, 169, 89, 0.5); 
+        /* Lueur autour du bouton , avec texte legerment voyant*/
+    transform: translateY(-2px); /* Bouton remonte légèrement, voila pourquoi ça sappelle hover, en mode ça monte*/
+}
+
+#themeToggle:active {
+    transform: scale(0.95); /* Réduit légèrement la taille pour effet de pression */
+}
+
+#themeToggle.clicked {
+    transform: scale(0.92); /* Réduit encore plus la taille pour simuler un "clic rapide", pris sur MDN pour plus de PEPS */
+}
+
+/*responsive pc*/
+@media (max-width: 1024px) {
+
+    h1 { font-size: 55px; }
+    h2 { font-size: 30px; }
+    h3 { font-size: 32px; }
+    h4 { font-size: 38px; }
+
+    .guide {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .entree a {
+        font-size: 40px;
+    }
+
+    /* Bandeau 1 */
+    .bandeau1 {
+        flex-direction: column;
+        height: auto;
+        align-items: center;
+    }
+    .image11, .image21, .image31 {
+        width: 80%;
+        margin: 20px auto;
+        height: auto;
+    }
+
+    /* Bandeau 2 */
+    .bandeau2 {
+        flex-direction: column;
+        height: auto;
+        align-items: center;
+        text-align: center;
+        padding-bottom: 30px;
+    }
+    .image12, .texte12 {
+        width: 80%;
+        margin: 20px;
+        height: auto;
+    }
+
+    /* Bandeau 3 */
+    .bandeau3 {
+        flex-wrap: wrap;
+        height: auto;
+        justify-content: center;
+    }
+    .image13, .image23, .image33, .image43 {
+        width: 40%;
+        margin: 20px;
+    }
+
+    /* Footer */
+    .imagefooter { width: 10%; }
+}
+
+/*responsive tel*/
+@media (max-width: 768px) {
+
+    h1 { font-size: 45px; }
+    h2 { font-size: 26px; }
+    h3 { font-size: 28px; }
+    h4 { font-size: 32px; }
+    p  { font-size: 18px; }
+
+    .banner {
+        height: auto;
+        padding-bottom: 20px;
+    }
+
+    .guide {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    /* TABS */
+    .tabs {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .tab {
+        font-size: 22px;
+        padding: 8px 15px;
+    }
+
+    /* Cartes des onglets */
+    .c1, .c2, .c3, .c4,
+    .r1, .r2, .r3, .r4,
+    .m1, .m2, .m3, .m4,
+    .l1, .l2, .l3, .l4 {
+        width: 45%;
+        margin: 10px;
+    }
+
+    /* Bandeau 1 */
+    .image11, .image21, .image31 {
+        width: 95%;
+    }
+
+    /* Bandeau 3 */
+    .image13, .image23, .image33, .image43 {
+        width: 80%;
+    }
+
+    /* Footer */
+    .imagefooter { width: 20%; }
+}
+
+

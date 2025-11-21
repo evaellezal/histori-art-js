@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="main.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+    <!-- importation de polices d'écritures depuis goolgle font-->
+    <title>Histori'art</title>
+</head>
+
+<body class="body">
+    <header class="banner">
+        <h1>Histori'art</h1>
+
+        <div class="main">
+            <h2>Le jeu de cartes sur l'histoire de l'art</h2>
+            <button class="button" id="themeToggle">Mode clair</button>
+            <!-- creation du bouton jour/nuit-->
+        </div>
+
+        <div class="guide">
+            <div class="entree">
+                <a href="index.html">Menu</a>
+            </div>
+            <div><h3>Le guide</h3></div>
+            <div><h3>Les collections</h3></div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- onglets tabs -->
+        <div class="tabs">
+            <button class="tab active" data-target="communes">Communes</button>
+            <button class="tab" data-target="rares">Rares</button>
+            <button class="tab" data-target="maitres">Maîtres</button>
+            <button class="tab" data-target="legendaires">Légendaires</button>
+        </div>
+
+        <!-- onglet carte socmmunes -->
+        <div id="communes" class="tab-content visible">
+            <!-- visible permet d'innitialiser le fait que lorqu'on ouvre la page c'est ça qui est affiché-->
+            <div class="communes">
+                <div class="titrec"><h4>Les Communes</h4></div>
+
+                <div class="c1"><img src="vague.jpg" alt="La vague Hokusai"></div>
+                <div class="c2"><img src="vitruve.png" alt="Homme de Vitruve"></div>
+                <div class="c3"><img src="van.png" alt="Van Gogh"></div>
+                <div class="c4"><img src="degas.png" alt="Degas"></div>
+            </div>
+        </div>
+
+        <!-- onglet cartes rares-->
+        <div id="rares" class="tab-content">
+            <div class="rare">
+                <div class="titrec"><h3>Les Rares</h3></div>
+
+                <div class="r1"><img src="liberté.jpg" alt="La Liberté"></div>
+                <div class="r2"><img src="solitude.png" alt="Le voyageur"></div>
+                <div class="r3"><img src="bisou.png" alt="Klimt"></div>
+                <div class="r4"><img src="renoir.png" alt="Renoir"></div>
+            </div>
+        </div>
+
+        <!-- onglet cartes maitres -->
+        <div id="maitres" class="tab-content">
+            <div class="maitre">
+                <div class="titrec"><h4>Les Maîtres</h4></div>
+
+                <div class="m1"><img src="popomme.jpg" alt="Magritte"></div>
+                <div class="m2"><img src="perle.png" alt="La jeune fille à la perle"></div>
+                <div class="m3"><img src="medusa.png" alt="Méduse"></div>
+                <div class="m4"><img src="courbet.png" alt="Courbet"></div>
+            </div>
+        </div>
+
+        <!-- onglet carte slégendaires -->
+        <div id="legendaires" class="tab-content">
+            <div class="legendaire">
+                <div class="titrec"><h3>Les Légendaires</h3></div>
+
+                <div class="l1"><img src="joconde.jpg" alt="La Joconde"></div>
+                <div class="l2"><img src="cri.jpg" alt="Le Cri"></div>
+                <div class="l3"><img src="venus.png" alt="Vénus"></div>
+                <div class="l4"><img src="danse.png" alt="Danse"></div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer id="pagefooter" class="footer">
+        <div class="imagefooter">
+            <img src="carte.png" alt="carte">
+        </div>
+        <div class="textfooter">
+            Tous droits réservés © 2025 Histori'art
+        </div>
+    </footer>
+</body>
+</html>
